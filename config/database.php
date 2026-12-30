@@ -1,5 +1,5 @@
-
 <?php
+declare(strict_types=1);
 class Database{
     public function connecter():PDO{
         $host = '127.0.0.1';
